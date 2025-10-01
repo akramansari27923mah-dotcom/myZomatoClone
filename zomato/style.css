@@ -1,0 +1,420 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.logo img {
+    width: 130px;
+    margin-right: 1.20rem;
+    cursor: pointer;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    margin-top: 5px;
+}
+
+.location-search>input {
+    padding: 1.20rem 3rem 1.20rem 1.1rem;
+    outline: none;
+    border: none;
+}
+
+.location-search>input::placeholder {
+    font-size: 1rem;
+    font-family: Okra, Helvetica, sans-serif;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0px 5px 0px rgb(223, 218, 218);
+    border: 1px solid rgb(230, 224, 224);
+    border-radius: 10px;
+}
+
+.loc>img {
+    position: relative;
+    left: 0.70rem;
+}
+
+.arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    right: 2rem;
+    gap: 0.50rem;
+}
+
+.arrow>img {
+    cursor: pointer;
+}
+
+.line>p {
+    font-size: 1.40rem;
+    font-weight: 900;
+}
+
+.search-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-2>input {
+    padding: 1.20rem 11.80rem 1.20rem 2rem;
+    border: none;
+    outline: none;
+}
+
+.search-2>input::placeholder {
+    font-size: 1rem;
+    font-family: Okra, Helvetica, sans-serif;
+}
+
+.find>img {
+    position: relative;
+    right: 24rem;
+}
+
+.but {
+    margin-left: 5rem;
+}
+
+.but>button {
+    padding: 0.50rem 1rem 0.50rem 1rem;
+    font-size: 1.20rem;
+    font-family: Okra, Helvetica, sans-serif;
+    color: rgb(128, 126, 126);
+    border: none;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* second nav */
+
+.second-nav {
+    height: 15.30vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    position: sticky;
+    top: 0px;
+
+}
+
+.nav-button {
+    padding: 0.60rem 1rem 0.60rem 2rem;
+    color: #9C9C9C;
+    font-size: 1rem;
+    border-radius: 0.60rem;
+    border: 1px solid rgb(170, 167, 167);
+    background-color: white;
+    cursor: pointer;
+    font-family: Okra, Helvetica, sans-serif;
+    position: sticky;
+    top: 0px;
+    margin-bottom: 1rem;
+}
+
+.fir-but {
+    display: flex;
+    column-gap: 1.20rem;
+    margin-left: 5.50rem;
+}
+
+.fir-but>img {
+    position: relative;
+    left: 2.90rem;
+    cursor: pointer;
+}
+
+.sec-but>button {
+    padding: 0.60rem 0.80rem 0.60rem 0.80rem;
+    color: #9C9C9C;
+    font-size: 1rem;
+    border-radius: 0.60rem;
+    border: 1px solid rgb(170, 167, 167);
+    background-color: white;
+    cursor: pointer;
+    font-family: Okra, Helvetica, sans-serif;
+}
+
+.thi-but {
+    display: flex;
+
+}
+
+.thi-but>button {
+    padding: 0.60rem 1.80rem 0.60rem 0.70rem;
+    color: #9C9C9C;
+    font-size: 1rem;
+    border-radius: 0.60rem;
+    border: 1px solid rgb(170, 167, 167);
+    background-color: white;
+    cursor: pointer;
+    margin-bottom: 1rem;
+    font-family: Okra, Helvetica, sans-serif;
+}
+
+.thi-but>img {
+    position: relative;
+    right: 1.70rem;
+    top: -0.50rem;
+    cursor: pointer;
+}
+
+.section {
+    height: 50vh;
+    margin-top: 1rem;
+    background-color: rgb(248, 248, 248);
+}
+
+.para>p {
+    font-size: 2rem;
+    font-family: Okra, Helvetica, sans-serif;
+    font-weight: 400;
+    padding: 1rem 0rem 0rem 7.80rem;
+}
+
+.section-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 2rem;
+    margin-top: 2rem;
+
+}
+
+.box-image {
+    border-radius: 6rem;
+    width: 25vh;
+    height: 10rem;
+    cursor: pointer;
+}
+
+.background {
+    background-image: url(e44c42ff4b60b025225c8691ef9735b11635781903.avif);
+    background-size: cover;
+}
+
+.background-1 {
+    background-image: url(d0bd7c9405ac87f6aa65e31fe55800941632716575.avif);
+    background-size: cover;
+}
+
+.background-2 {
+    background-image: url(bf2d0e73add1c206aeeb9fec762438111727708719.avif);
+    background-size: cover;
+}
+
+.background-3 {
+    background-image: url(197987b7ebcd1ee08f8c25ea4e77e20f1634731334.avif);
+    background-size: cover;
+}
+
+.background-4 {
+    background-image: url(52eb9796bb9bcf0eba64c643349e97211634401116.avif);
+    background-size: cover;
+}
+
+.background-5 {
+    background-image: url(9cdab6d5f275b8d2532e3878134ddbda.avif);
+    background-size: cover;
+    background-position: center;
+}
+
+.section-para {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 8rem;
+    margin-top: 1rem;
+    margin-left: 1.20rem;
+}
+
+.section-para p {
+    font-size: 1.4rem;
+    font-weight: 500;
+    font-family: Okra, Helvetica, sans-serif;
+    color: rgb(56, 55, 55);
+    cursor: pointer;
+}
+
+/* section-2 */
+
+.section-2 {
+    height: 70vh;
+}
+
+.section-2-image {
+    display: flex;
+    justify-content: center;
+    column-gap: 4rem;
+    margin-top: 2rem;
+}
+
+.box-2-image {
+    width: 50vh;
+    height: 40vh;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+.paragraph {
+    margin-top: 0.50rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.50rem;
+}
+
+.paragraph-1 {
+    color: black;
+    font-family: Okra, Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: 1.20rem;
+}
+
+.paragraph-2 {
+    color: rgb(129, 126, 126);
+    font-family: Okra, Helvetica, sans-serif;
+    font-size: 0.90rem;
+}
+
+.paragraph-3 {
+    color: rgb(141, 14, 14);
+    font-family: Okra, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+.background-image-0 {
+    background-image: url(dada8948cca6a79cbe9d6676ae06c93a_o2_featured_v2.avif);
+    background-size: cover;
+}
+
+.background-image-1 {
+    background-image: url(a1f66911a9fa18657ef99fa7adfaf43d_o2_featured_v2.avif);
+    background-size: cover;
+}
+
+.background-image-2 {
+    background-image: url(8a0e42331d930b04b3a11ce95dea7fa7_o2_featured_v2.avif);
+    background-size: cover;
+
+}
+
+/* background-image-sec-3-0 */
+
+.background-image-sec-3-0 {
+    background-image: url(sec_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.background-image-sec-3-1 {
+    background-image: url(sec-2_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: 23.70rem;
+    background-repeat: no-repeat;
+}
+
+.background-image-sec-3-2 {
+    background-image: url(sec-3_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+}
+
+
+/* background-image-sec-4-0 */
+.background-image-sec-4-0 {
+    background-image: url(sec-4-1_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.background-image-sec-4-1 {
+    background-image: url(sec-4-2_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.background-image-sec-4-2 {
+    background-image: url(sec-4-3_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+}
+
+
+/* section-5 */
+.background-image-sec-5-0 {
+    background-image: url(sec-5-1_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.background-image-sec-5-1 {
+    background-image: url(sec-5-2_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.background-image-sec-5-2 {
+    background-image: url(sec-5-3_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+}
+
+/* section-6 */
+
+.background-image-sec-6-0 {
+    background-image: url(sec-6-1_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.background-image-sec-6-1 {
+    background-image: url(sec-6-2_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.background-image-sec-6-2 {
+    background-image: url(sec-6-3_o2_featured_v2\ \(1\).avif);
+    background-position: center center;
+    background-size: cover;
+}
+
+/* section-7 */
+
+.background-image-sec-7-0 {
+    background-image: url(sec-7-1_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.background-image-sec-7-1 {
+    background-image: url(sec-7-2_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.background-image-sec-7-2 {
+    background-image: url(sec-7-3_o2_featured_v2.avif);
+    background-position: center center;
+    background-size: cover;
+}
